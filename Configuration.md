@@ -1,0 +1,1 @@
+### Config file can be found in your instance's config folder and the file is called `elytra_swap.json5` and can be edited using standard notepad, where every option is described.
