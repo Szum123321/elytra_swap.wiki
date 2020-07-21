@@ -13,8 +13,9 @@ In case when you have more than one elytra or chestplate, you can set which item
 Another neat feature provided by this mod is easy takeoff. When you click the air with a firework in hand while you stand on the ground and have an elytra in the inventory, you will get kicked up into the air.
 
 ### Command:
-This mod uses one main command: `/swap` which does not require any permissions. Next there are two options:
- * 'toggle', which lets you enable and disable mod's functionality with options `enable` and `disable`.
+This mod uses one main command: `/swap` which does not require any permissions. Next, there are two options:
+ * `toggle`, which lets you enable and disable mod's functionality with options `enable` and `disable`.
     If don't provide any potions you'll see message telling you whether elytra swap is enabled or not.
+ * `apply`, which lets you set which item would be used first for swapping. Let's say that you have two or more elytras, but you want only one, exact elytra to be used. Then you put that elytra into your hot bar and
 
 
